@@ -27,6 +27,16 @@ This API is created by me for learn about Python. This API use FastAPI as Python
 
 ## Set-up-env-file
 
+Set up your env like this below based on your configuration :
+
+```
+DATABASE_HOST=<YOUR DATABASE HOSTNAME>
+DATABASE_PORT=<YOUR DATABASE PORT>
+DATABASE_USERNAME=<YOUR DATABASE USERNAME>
+DATABASE_PASSWORD=<YOUR DATABASE PASSWORD>
+DATABASE_NAME=<YOUR DATABASE NAME>
+```
+
 ## Feature
 
 1. Login and Register API (Coming Soon)
